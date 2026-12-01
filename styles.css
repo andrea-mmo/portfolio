@@ -1101,14 +1101,15 @@ figcaption {
   color: var(--ink-soft);
 }
 
-/* Design concepts: one card per proposal, linking to the live page */
+/* Design concepts: one card per proposal */
 .concepts {
   display: grid;
   gap: 32px 24px;
   margin-top: 40px;
 }
 
-.concepts a {
+.concepts a,
+.concepts .concept {
   display: block;
   color: var(--ink);
   text-decoration: none;
@@ -1736,4 +1737,10 @@ main {
   background: var(--accent);
   color: #fff;
   font-weight: 600;
+}
+
+.concepts-note {
+  margin-top: 12px;
+  max-width: 62ch;
+  color: var(--ink-soft);
 }
