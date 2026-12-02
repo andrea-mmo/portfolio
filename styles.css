@@ -1795,31 +1795,6 @@ main {
   text-transform: uppercase;
 }
 
-/* Wide featured cover: three phones side by side */
-.shot-phone-left,
-.shot-phone-mid,
-.shot-phone-right {
-  width: 25%;
-}
-
-.shot-phone-left {
-  left: 8%;
-  top: 18%;
-  transform: rotate(-5deg);
-}
-
-.shot-phone-mid {
-  left: 37.5%;
-  top: 11%;
-  z-index: 1;
-}
-
-.shot-phone-right {
-  right: 8%;
-  top: 18%;
-  transform: rotate(5deg);
-}
-
 /* Ben Fet: mark the direction the client chose */
 .concept-chosen {
   display: inline-block;
