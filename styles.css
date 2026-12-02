@@ -1736,6 +1736,65 @@ main {
   }
 }
 
+/* Wide featured cover: desktop screenshot with the phone in front */
+.shot-duo {
+  background: var(--shot-bg, var(--surface));
+}
+
+.shot-duo .shot-browser {
+  position: absolute;
+  left: 6%;
+  top: 17%;
+  width: 74%;
+}
+
+.shot-duo .shot-phone {
+  right: 6%;
+  top: 22%;
+  width: 22%;
+}
+
+/* Keeps the wide cover's shape on very narrow screens too */
+.product-featured .product-shot.shot-duo {
+  aspect-ratio: 16 / 10;
+  padding: 0;
+}
+
+/* Less central project: a compact row under the grid */
+.product.product-small {
+  grid-column: 1 / -1;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.product-small .product-shot {
+  flex: 0 0 120px;
+  width: 120px;
+  aspect-ratio: 1;
+}
+
+.product-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 62ch;
+}
+
+.product-small h3 {
+  margin-top: 4px;
+}
+
+.product .product-also {
+  margin: 0;
+  font-family: var(--f-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 /* Wide featured cover: three phones side by side */
 .shot-phone-left,
 .shot-phone-mid,
