@@ -1729,6 +1729,13 @@ main {
   transform: rotate(8deg) translateX(4px);
 }
 
+/* Six-image post carousel: same strip as the stories, six across on wide screens */
+@media (min-width: 760px) {
+  .ig-stories.ig-carousel {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
 /* Wide featured cover: three phones side by side */
 .shot-phone-left,
 .shot-phone-mid,
